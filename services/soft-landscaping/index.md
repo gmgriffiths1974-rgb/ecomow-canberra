@@ -66,9 +66,9 @@ Spring (Sept–Nov) and autumn (Feb–May) are the sweet spots — soil is warm 
 
 ## Other services for garden beds and green spaces.
 
-## Soft landscaping across Canberra, suburb by suburb.
+## Soft landscaping across Canberra and Queanbeyan.
 
-Kai works out of Hackett and covers 105 suburbs across Canberra and Queanbeyan. Pick your suburb for the local detail, or just call and ask.
+Kai works out of Hackett and covers Canberra and Queanbeyan. [See the suburbs we service](https://ecomowcanberra.com.au/suburbs/), or just call and ask.
 
 ## Ready to plant?
 

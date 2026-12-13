@@ -115,43 +115,9 @@ Garden weeds are removed by hand at every visit. If your scope asks for weed spr
 
 Yes. Extra work is quoted in writing, with the price set out before anything starts, and it starts only once the strata manager approves it.
 
-## Every suburb in Canberra and Queanbeyan.
+## Across Canberra and Queanbeyan.
 
-### Inner North
-
-Acton, Ainslie, Braddon, Campbell, City, Dickson, Downer, Hackett, Lyneham, O'Connor, Reid, Turner, Watson.
-
-### Inner South
-
-Barton, Deakin, Forrest, Griffith, Kingston, Narrabundah, Parkes, Red Hill, Yarralumla.
-
-### Woden Valley
-
-Chifley, Curtin, Farrer, Garran, Hughes, Isaacs, Lyons, Mawson, O'Malley, Pearce, Phillip, Swinger Hill, Torrens.
-
-### Weston Creek
-
-Chapman, Duffy, Fisher, Holder, Rivett, Stirling, Waramanga, Weston.
-
-### Molonglo Valley
-
-Coombs, Denman Prospect, Molonglo, Whitlam, Wright.
-
-### Belconnen
-
-Aranda, Belconnen, Bruce, Charnwood, Cook, Dunlop, Evatt, Florey, Flynn, Fraser, Giralang, Hawker, Higgins, Holt, Kaleen, Latham, Lawson, Macgregor, Macnamara, Macquarie, McKellar, Melba, Page, Scullin, Spence, Strathnairn, Weetangera.
-
-### Gungahlin
-
-Amaroo, Bonner, Casey, Crace, Forde, Franklin, Gungahlin, Harrison, Jacka, Mitchell, Moncrieff, Ngunnawal, Nicholls, Palmerston, Taylor, Throsby.
-
-### Tuggeranong
-
-Banks, Bonython, Calwell, Chisholm, Conder, Fadden, Gilmore, Gordon, Gowrie, Greenway, Isabella Plains, Kambah, Macarthur, Monash, Oxley, Richardson, Theodore, Wanniassa.
-
-### Queanbeyan and surrounds
-
-Crestwood, Googong, Greenleigh, Jerrabomberra, Karabar, Oaks Estate, Queanbeyan, Queanbeyan East, Queanbeyan West.
+Kai works in every Canberra district and in Queanbeyan: Inner North, Inner South, Woden Valley, Weston Creek, Molonglo Valley, Belconnen, Gungahlin and Tuggeranong. [See the full list of suburbs](https://ecomowcanberra.com.au/suburbs/). If yours is not on it, call and ask.
 
 ## Have a complex or site that needs its grounds looked after?
 

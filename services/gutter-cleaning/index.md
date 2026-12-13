@@ -64,9 +64,9 @@ Yes. Clogged gutters filled with dry leaves and debris are a serious bushfire ri
 
 ## Other services that pair well with gutter cleaning.
 
-## Gutter cleaning across Canberra, suburb by suburb.
+## Gutter cleaning across Canberra and Queanbeyan.
 
-Kai works out of Hackett and covers 105 suburbs across Canberra and Queanbeyan. Pick your suburb for the local detail, or just call and ask.
+Kai works out of Hackett and covers Canberra and Queanbeyan. [See the suburbs we service](https://ecomowcanberra.com.au/suburbs/), or just call and ask.
 
 ## Need your gutters cleared?
 

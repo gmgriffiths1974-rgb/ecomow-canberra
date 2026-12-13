@@ -1305,6 +1305,26 @@
       "source": "/hedge-trimming-yarralumla/:path*",
       "destination": "/services/hedge-trimming/",
       "statusCode": 301
+    },
+    {
+      "source": "/hedge-trimming-oconnor/index.md",
+      "destination": "/services/hedge-trimming/index.md",
+      "statusCode": 301
+    },
+    {
+      "source": "/hedge-trimming-oconnor",
+      "destination": "/services/hedge-trimming/",
+      "statusCode": 301
+    },
+    {
+      "source": "/hedge-trimming-oconnor/",
+      "destination": "/services/hedge-trimming/",
+      "statusCode": 301
+    },
+    {
+      "source": "/hedge-trimming-oconnor/:path*",
+      "destination": "/services/hedge-trimming/",
+      "statusCode": 301
     }
   ],
   "headers": [

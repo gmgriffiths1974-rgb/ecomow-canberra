@@ -12,7 +12,7 @@ Deakin is family-blocks-meets-embassy-adjacent — generous lawns, mature garden
 
 From routine lawns and verges to full cleanups, hedging and mulching — we cover it all in Deakin with quiet battery equipment and a proper tidy finish.
 
-- Lawn mowing and edging Season-right height, sharp edges, clean blower finish. Verges and nature strips included on request. Lawn mowing in Deakin
+- Lawn mowing and edging Season-right height, sharp edges, clean blower finish. Verges and nature strips included on request. See details
 
 ### Lawn mowing and edging
 

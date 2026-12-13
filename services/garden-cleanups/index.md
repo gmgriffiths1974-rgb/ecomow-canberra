@@ -78,9 +78,9 @@ Absolutely. We do a lot of pre-sale and end-of-lease garden work. A tidy garden 
 
 ## Other services that work well after a cleanup.
 
-## Garden cleanups across Canberra, suburb by suburb.
+## Garden cleanups across Canberra and Queanbeyan.
 
-Kai works out of Hackett and covers 105 suburbs across Canberra and Queanbeyan. Pick your suburb for the local detail, or just call and ask.
+Kai works out of Hackett and covers Canberra and Queanbeyan. [See the suburbs we service](https://ecomowcanberra.com.au/suburbs/), or just call and ask.
 
 ## Garden need a reset?
 

@@ -78,9 +78,9 @@ Turf laying costs depend on the area, ground conditions, and turf variety you ch
 
 ## Other services that work well with new turf.
 
-## Turf laying across Canberra, suburb by suburb.
+## Turf laying across Canberra and Queanbeyan.
 
-Kai works out of Hackett and covers 105 suburbs across Canberra and Queanbeyan. Pick your suburb for the local detail, or just call and ask.
+Kai works out of Hackett and covers Canberra and Queanbeyan. [See the suburbs we service](https://ecomowcanberra.com.au/suburbs/), or just call and ask.
 
 ## Want a new lawn?
 

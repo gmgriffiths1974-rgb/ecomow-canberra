@@ -66,9 +66,9 @@ Absolutely. Organic and slow-release fertilisers work differently to synthetic f
 
 ## Other services that pair well with fertilising.
 
-## Fertilising across Canberra, suburb by suburb.
+## Fertilising across Canberra and Queanbeyan.
 
-Kai works out of Hackett and covers 105 suburbs across Canberra and Queanbeyan. Pick your suburb for the local detail, or just call and ask.
+Kai works out of Hackett and covers Canberra and Queanbeyan. [See the suburbs we service](https://ecomowcanberra.com.au/suburbs/), or just call and ask.
 
 ## Ready to feed your lawn properly?
 
