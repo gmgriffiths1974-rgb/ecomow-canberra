@@ -66,9 +66,9 @@ Timing depends on the grub type. Curl grubs (November–December) need treating 
 
 ## Other services that pair well with pest control.
 
-## Pest spraying across Canberra, suburb by suburb.
+## Pest spraying across Canberra and Queanbeyan.
 
-Kai works out of Hackett and covers 105 suburbs across Canberra and Queanbeyan. Pick your suburb for the local detail, or just call and ask.
+Kai works out of Hackett and covers Canberra and Queanbeyan. [See the suburbs we service](https://ecomowcanberra.com.au/suburbs/), or just call and ask.
 
 ## Got a pest problem that needs identifying and treating?
 

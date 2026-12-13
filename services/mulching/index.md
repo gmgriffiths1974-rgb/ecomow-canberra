@@ -66,9 +66,9 @@ No. Mulch piled right against plant stems and tree trunks traps moisture and can
 
 ## Other services that work well with mulching.
 
-## Mulching across Canberra, suburb by suburb.
+## Mulching across Canberra and Queanbeyan.
 
-Kai works out of Hackett and covers 105 suburbs across Canberra and Queanbeyan. Pick your suburb for the local detail, or just call and ask.
+Kai works out of Hackett and covers Canberra and Queanbeyan. [See the suburbs we service](https://ecomowcanberra.com.au/suburbs/), or just call and ask.
 
 ## Garden beds need mulch?
 

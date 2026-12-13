@@ -66,9 +66,9 @@ Yes, always. Every hedge trimming job includes full cleanup — clippings collec
 
 ## Other services that pair well with hedge trimming.
 
-## Hedge trimming across Canberra, suburb by suburb.
+## Hedge trimming across Canberra and Queanbeyan.
 
-Kai works out of Hackett and covers 105 suburbs across Canberra and Queanbeyan. Pick your suburb for the local detail, or just call and ask.
+Kai works out of Hackett and covers Canberra and Queanbeyan. [See the suburbs we service](https://ecomowcanberra.com.au/suburbs/), or just call and ask.
 
 ## Need your hedges sorted?
 

@@ -59,22 +59,16 @@ def service_name(source: str) -> str:
 
 
 def build_block(name: str) -> str:
-    heading = f"{name} across Canberra, suburb by suburb." if name \
-        else "Where Kai works, suburb by suburb."
-    links = "\n".join(
-        f'        <a href="/suburbs/{slug}/">{label}</a>'
-        for slug, label in SUBURBS
-    )
+    # 14 December 2026: the 31-link list was replaced by one sentence linking
+    # to /suburbs/, so the site carries one suburb list, once (Gary's decision).
+    heading = f"{name} across Canberra and Queanbeyan." if name \
+        else "Where Kai works."
     return f"""{BEGIN}
 <section class="section section--cream" aria-labelledby="suburbs-heading">
   <div class="container-narrow">
     <span class="eyebrow">Where we work</span>
     <h2 id="suburbs-heading">{heading}</h2>
-    <p>Kai works out of Hackett and covers {len(SUBURBS)} suburbs across {AREA_SUMMARY}. Pick your suburb for the local detail, or just call and ask.</p>
-    <nav class="nearby" aria-label="Suburbs we service">
-{links}
-        <a href="/suburbs/">All suburbs</a>
-    </nav>
+    <p>Kai works out of Hackett and covers Canberra and Queanbeyan. <a href="/suburbs/">See the suburbs we service</a>, or just call and ask.</p>
   </div>
 </section>
 
@@ -103,11 +97,13 @@ def process(path: str) -> str:
 
     with open(path, "w", encoding="utf-8") as handle:
         handle.write(updated)
-    return f"OK ({len(SUBURBS)} suburb links)"
+    return "OK"
 
 
 def main() -> int:
-    pages = sorted(glob.glob("services/*/index.html"))
+    # The strata page carries its own "where Kai works" section.
+    pages = sorted(p for p in glob.glob("services/*/index.html")
+                   if "commercial-strata" not in p)
     if not pages:
         print("No service pages found. Run from the repo root.", file=sys.stderr)
         return 1

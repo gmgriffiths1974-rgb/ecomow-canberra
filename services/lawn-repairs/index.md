@@ -78,9 +78,9 @@ Top dressing and overseeding takes about 4-8 weeks to really show improvement de
 
 ## Other services that work well with lawn repairs.
 
-## Lawn repairs across Canberra, suburb by suburb.
+## Lawn repairs across Canberra and Queanbeyan.
 
-Kai works out of Hackett and covers 105 suburbs across Canberra and Queanbeyan. Pick your suburb for the local detail, or just call and ask.
+Kai works out of Hackett and covers Canberra and Queanbeyan. [See the suburbs we service](https://ecomowcanberra.com.au/suburbs/), or just call and ask.
 
 ## Tired lawn need reviving?
 

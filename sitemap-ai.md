@@ -39,10 +39,6 @@
 
 
 ## Hedge Trimming Pages
-- **Hedge trimming O'Connor, ACT  — Local battery-powered  — EcoMow**: Hedge trimming in O'Connor 2602. Battery-powered, quiet, neighbour-friendly. Tidy finish, clear pricing, fast scheduling...
-  - HTML: https://ecomowcanberra.com.au/hedge-trimming-oconnor/
-  - Markdown: https://ecomowcanberra.com.au/hedge-trimming-oconnor/index.md
-
 - **Hedge Trimming Canberra  — Eco-Friendly  — EcoMow Canberra**: Quiet, battery-powered hedge trimming across Canberra. Photinia, lilly pilly, box hedge and more. Clean shapes, green wa...
   - HTML: https://ecomowcanberra.com.au/services/hedge-trimming/
   - Markdown: https://ecomowcanberra.com.au/services/hedge-trimming/index.md

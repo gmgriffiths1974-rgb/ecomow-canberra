@@ -12,13 +12,13 @@ Red Hill has the biggest blocks and the most serious gardens of anywhere we work
 
 From routine lawns and verges to full cleanups, hedging and mulching — we cover it all in Red Hill with quiet battery equipment and a proper tidy finish.
 
-- Lawn mowing and edging Season-right height, sharp edges, clean blower finish. Verges and nature strips included on request. Lawn mowing in Red Hill
+- Lawn mowing and edging Season-right height, sharp edges, clean blower finish. Verges and nature strips included on request. See details
 
 ### Lawn mowing and edging
 
 Season-right height, sharp edges, clean blower finish. Verges and nature strips included on request.
 
-- Hedging and pruning Accurate shaping, height control, tidy drop zones. Neat lines, clippings handled. Hedge trimming in Red Hill
+- Hedging and pruning Accurate shaping, height control, tidy drop zones. Neat lines, clippings handled. See details
 
 ### Hedging and pruning
 

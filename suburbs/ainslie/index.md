@@ -12,13 +12,13 @@ Ainslie has some of Canberra's best-loved heritage cottages, nature strips wide 
 
 From routine lawns and verges to full cleanups, hedging and mulching — we cover it all in Ainslie with quiet battery equipment and a proper tidy finish.
 
-- Lawn mowing and edging Season-right height, sharp edges, clean blower finish. Verges and nature strips included on request. Lawn mowing in Ainslie
+- Lawn mowing and edging Season-right height, sharp edges, clean blower finish. Verges and nature strips included on request. See details
 
 ### Lawn mowing and edging
 
 Season-right height, sharp edges, clean blower finish. Verges and nature strips included on request.
 
-- Hedging and pruning Accurate shaping, height control, tidy drop zones. Neat lines, clippings handled. Hedge trimming in Ainslie
+- Hedging and pruning Accurate shaping, height control, tidy drop zones. Neat lines, clippings handled. See details
 
 ### Hedging and pruning
 

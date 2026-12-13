@@ -66,9 +66,9 @@ Pressure cleaning with water alone handles most jobs — dirt, moss, and algae c
 
 ## Other services for property maintenance.
 
-## Pressure cleaning across Canberra, suburb by suburb.
+## Pressure cleaning across Canberra and Queanbeyan.
 
-Kai works out of Hackett and covers 105 suburbs across Canberra and Queanbeyan. Pick your suburb for the local detail, or just call and ask.
+Kai works out of Hackett and covers Canberra and Queanbeyan. [See the suburbs we service](https://ecomowcanberra.com.au/suburbs/), or just call and ask.
 
 ## Ready to refresh your outdoor surfaces?
 

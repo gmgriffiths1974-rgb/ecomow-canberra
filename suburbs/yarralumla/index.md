@@ -12,13 +12,13 @@ Yarralumla is quietly one of our favourite suburbs to work in — embassy belt, 
 
 From routine lawns and verges to full cleanups, hedging and mulching — we cover it all in Yarralumla with quiet battery equipment and a proper tidy finish.
 
-- Lawn mowing and edging Season-right height, sharp edges, clean blower finish. Verges and nature strips included on request. Lawn mowing in Yarralumla
+- Lawn mowing and edging Season-right height, sharp edges, clean blower finish. Verges and nature strips included on request. See details
 
 ### Lawn mowing and edging
 
 Season-right height, sharp edges, clean blower finish. Verges and nature strips included on request.
 
-- Hedging and pruning Accurate shaping, height control, tidy drop zones. Neat lines, clippings handled. Hedge trimming in Yarralumla
+- Hedging and pruning Accurate shaping, height control, tidy drop zones. Neat lines, clippings handled. See details
 
 ### Hedging and pruning
 

@@ -12,13 +12,13 @@ Based right here in Hackett 2602. EcoMow delivers quiet, battery-powered lawn an
 
 From routine lawns and verges to full cleanups, hedging and mulching — we cover it all in Hackett with quiet battery equipment and a proper tidy finish.
 
-- Lawn mowing and edging Season-right height, sharp edges, clean blower finish. Verges and nature strips included on request. Lawn mowing in Hackett
+- Lawn mowing and edging Season-right height, sharp edges, clean blower finish. Verges and nature strips included on request. See details
 
 ### Lawn mowing and edging
 
 Season-right height, sharp edges, clean blower finish. Verges and nature strips included on request.
 
-- Hedging and pruning Accurate shaping, height control and clear entries and sight lines. Neat lines, safe drop-zone. Hedge trimming in Hackett
+- Hedging and pruning Accurate shaping, height control and clear entries and sight lines. Neat lines, safe drop-zone. See details
 
 ### Hedging and pruning
 

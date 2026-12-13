@@ -78,9 +78,9 @@ No. We never work within striking distance of powerlines — it's dangerous and 
 
 ## Other services that pair well with light tree work.
 
-## Light tree work across Canberra, suburb by suburb.
+## Light tree work across Canberra and Queanbeyan.
 
-Kai works out of Hackett and covers 105 suburbs across Canberra and Queanbeyan. Pick your suburb for the local detail, or just call and ask.
+Kai works out of Hackett and covers Canberra and Queanbeyan. [See the suburbs we service](https://ecomowcanberra.com.au/suburbs/), or just call and ask.
 
 ## Ready to get those branches sorted?
 

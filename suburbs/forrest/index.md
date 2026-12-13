@@ -18,7 +18,7 @@ From routine lawns and verges to full cleanups, hedging and mulching — we cove
 
 Season-right height, sharp edges, clean blower finish. Verges and nature strips included on request.
 
-- Hedging and pruning Accurate shaping, height control, tidy drop zones. Neat lines, clippings handled. Hedge trimming in Forrest
+- Hedging and pruning Accurate shaping, height control, tidy drop zones. Neat lines, clippings handled. See details
 
 ### Hedging and pruning
 

@@ -12,7 +12,7 @@ Braddon's had a facelift over the last decade — new apartment blocks, trendy t
 
 From routine lawns and verges to full cleanups, hedging and mulching — we cover it all in Braddon with quiet battery equipment and a proper tidy finish.
 
-- Lawn mowing and edging Season-right height, sharp edges, clean blower finish. Verges and nature strips included on request. Lawn mowing in Braddon
+- Lawn mowing and edging Season-right height, sharp edges, clean blower finish. Verges and nature strips included on request. See details
 
 ### Lawn mowing and edging
 
