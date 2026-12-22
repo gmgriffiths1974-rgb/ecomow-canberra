@@ -27,13 +27,28 @@
       "statusCode": 301
     },
     {
+      "source": "/services/pest-spraying",
+      "destination": "/services/",
+      "statusCode": 301
+    },
+    {
+      "source": "/services/pest-spraying/",
+      "destination": "/services/",
+      "statusCode": 301
+    },
+    {
+      "source": "/services/pest-spraying/index.md",
+      "destination": "/services/",
+      "statusCode": 301
+    },
+    {
       "source": "/services/organic-pest-control",
-      "destination": "/services/pest-spraying/",
+      "destination": "/services/",
       "statusCode": 301
     },
     {
       "source": "/services/organic-pest-control/",
-      "destination": "/services/pest-spraying/",
+      "destination": "/services/",
       "statusCode": 301
     },
     {

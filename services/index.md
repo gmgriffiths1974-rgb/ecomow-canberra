@@ -120,15 +120,6 @@ Leaves, clippings, branches and garden waste cleared from your property and disp
 - Responsible disposal at approved facilities
 - Standalone or add-on to any garden service
 
-## Organic pest control
-
-Pet-safe, organic solutions for ticks and garden pests that actually work. We prioritise low-impact, label-approved options for outdoor garden pests and only use stronger products when absolutely needed and with your approval.
-
-- Pet and family-safe treatments
-- Organic, environmentally friendly options
-- Targeted tick and pest control
-- Follow-up treatments as needed
-
 ## Weeding
 
 Keep your garden beds pristine with regular weeding and prevention strategies. Hand weeding for precision, organic herbicide options only when you ask for them.

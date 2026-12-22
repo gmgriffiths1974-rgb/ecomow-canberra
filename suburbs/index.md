@@ -62,12 +62,6 @@ Gutters cleared and accessible downpipes tested.
 
 Small to medium trees. Not in powerline zones.
 
-- Organic pest control Low-impact, label-approved options on request.
-
-### Organic pest control
-
-Low-impact, label-approved options on request.
-
 ## Don't see your suburb? Ask anyway.
 
 We cover all of Canberra and Queanbeyan. If your suburb isn't listed above, text us your address and we'll let you know — chances are we're already working nearby.

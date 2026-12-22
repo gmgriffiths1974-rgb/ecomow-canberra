@@ -81,10 +81,6 @@
   - HTML: https://ecomowcanberra.com.au/services/mulching/
   - Markdown: https://ecomowcanberra.com.au/services/mulching/index.md
 
-- **Garden Pest & Bug Spraying Canberra  — EcoMow Canberra**: Targeted garden pest control across Canberra. Lawn grubs, aphids, scale and more. Low-impact approach, identification fi...
-  - HTML: https://ecomowcanberra.com.au/services/pest-spraying/
-  - Markdown: https://ecomowcanberra.com.au/services/pest-spraying/index.md
-
 - **Pre-Sale & End of Lease Gardening Canberra  — EcoMow Canberra**: Get your garden inspection-ready fast. Pre-sale cleanups, end-of-lease gardening and rental inspections across Canberra....
   - HTML: https://ecomowcanberra.com.au/services/pre-sale-end-of-lease/
   - Markdown: https://ecomowcanberra.com.au/services/pre-sale-end-of-lease/index.md
