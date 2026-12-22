@@ -6,7 +6,7 @@ canonical: "https://ecomowcanberra.com.au/services/"
 
 # Complete lawn and garden services. Quiet, clean, properly done.
 
-From lawn mowing and edging to turf laying, pressure cleaning and complete garden makeovers — eighteen services across Canberra using battery-powered, solar-charged equipment. One team, tidy finishes, no drama.
+From lawn mowing and edging to turf laying, pressure cleaning and complete garden makeovers — seventeen services across Canberra using battery-powered, solar-charged equipment. One team, tidy finishes, no drama.
 
 Jump to a service:
 
