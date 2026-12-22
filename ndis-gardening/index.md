@@ -83,7 +83,7 @@ Download the one-page referral pack (PDF)
 
 ## Send the address, and Kai will come back to you.
 
-Or call or text Kai on 0468 039 979 , or email ecomowcanberra@gmail.com .
+Or call or text Kai on 0468 039 979 , or email kai@ecomowcanberra.com.au .
 
 Please don't include the participant's NDIS number or health details here. Those go in the service agreement. See our privacy page .
 

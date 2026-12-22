@@ -81,7 +81,7 @@ Kai Griffiths owns EcoMow Canberra (ABN 99 174 822 537). He prices every quote a
 
 ## Send the site and the scope, and Kai will quote it.
 
-Or call or text Kai on 0468 039 979 . To send the work order as a PDF, email it to ecomowcanberra@gmail.com .
+Or call or text Kai on 0468 039 979 . To send the work order as a PDF, email it to kai@ecomowcanberra.com.au .
 
 See our privacy page for how we look after your details.
 

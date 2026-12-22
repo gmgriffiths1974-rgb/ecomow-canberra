@@ -33,7 +33,7 @@ The site's fonts load from Google Fonts, which sees the request your browser mak
 
 ## Questions
 
-To ask what we hold about you, or to have it corrected or deleted, email ecomowcanberra@gmail.com or call 0468 039 979 .
+To ask what we hold about you, or to have it corrected or deleted, email kai@ecomowcanberra.com.au or call 0468 039 979 .
 
 ---
 *Source: [Privacy](https://ecomowcanberra.com.au/privacy/)*
